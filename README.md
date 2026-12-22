@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Sejal Pokale GitHub Banner">
+  <img src="./Banner.png.png" width="100%" alt="Sejal Pokale GitHub Banner">
 </p>
 
 <h1 align="center">Hi 👋, I'm Sejal Pokale</h1>
