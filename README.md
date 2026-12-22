@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.png" width="100%" alt="Sejal Pokale GitHub Banner">
+</p>
+
 <h1 align="center">Hi 👋, I'm Sejal Pokale</h1>
 
 <h3 align="center">B.Tech CSE (AI & ML) Student | Aspiring Developer</h3>
