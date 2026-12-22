@@ -1,5 +1,3 @@
-
-
 <h1 align="center">Hi 👋, I'm Sejal Pokale</h1>
 
 <h3 align="center">B.Tech CSE (AI & ML) Student | Aspiring Developer</h3>
@@ -8,9 +6,9 @@
   Learning, Building and Growing One Project at a Time 🚀
 </p>
 
----
 
-### 👩‍💻 About Me
+
+👩‍💻 About Me
 
 - 🎓 B.Tech student in Computer Science (AI & ML)
 - 💻 Currently learning Python and Web Development
@@ -19,28 +17,27 @@
 - 🚀 Working on building my technical skills through projects
 - 🎯 Goal: Become a skilled software and AI/ML professional
 
-### 🛠️ Technologies I'm Learning
+🛠️ Technologies I'm Learning
 
 - Python
 - HTML
 - CSS
-- JavaScript
 - Git & GitHub
 
-### 📂 My Projects
+ 📂 My Projects
 
 - **Placement IQ** – Student Placement Prediction using Machine Learning.
 
-### 📚 Currently Learning
+📚 Currently Learning
 
 - Python Programming
 - Web Development
 - GitHub and Version Control
 - Machine Learning Fundamentals
 
-### 🤝 Connect With Me
+🤝 Connect With Me
 
-- LinkedIn: Add your LinkedIn URL here
+- LinkedIn:www.linkedin.com/in/sejalpokale775
 
 ---
 
